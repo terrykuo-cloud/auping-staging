@@ -358,3 +358,8 @@ Noble 原本已是 /beds/ ModelSlider 第五項，桌面版因既有 setupModelS
 影片本地化：30 頁影片來源與 11 張 poster 改至 assets/local-videos；保留原內容、時長與音軌，H.264/AAC 網頁版本上限 1280px。snapshot 僅使用同源 MP4，移除其他 GitHub 帳戶的影片 fallback。既有 Ventex MP4 音訊轉 AAC。來源與 SHA-256 見 docs/video-local-assets-20261201.json。完整上線播放驗證尚待完成。
 
 影片驗證收據：6e8d5df5 測試站部署成功。61 個檔案解碼及線上 HTTP206 通過，30 頁的 65 個頁面影片＋3 個床墊彈窗影片均確認 currentTime 前進。1440 桌機全路由；390/440 手機尺寸按播放器家族檢查，實體 iPhone Safari 尚未驗收。首頁與寢具沿用專屬按鈕，床墊 decorative preview 沿用 viewport autoplay。正式站未更新；其他圖片/srcset/字型及外部腳本本地化仍待處理。詳見 docs/video-repair-20261201.json。
+
+
+## 2026-12-01 素材完整本地化
+
+圖片、srcset、手機動態圖片、字型、地圖程式庫與可取得的 PDF 改為同源檔案。三個 nextUrl helper 保留既有 owner，只回傳本地路徑。移除追蹤像素與失效預載；一份已失效 PDF 明確標註。七支既有大影片轉 H.264/AAC、最大 1280px，時長與解碼檢查通過。發布工具只複製有引用的素材，原始檔與歷史證據保留。OpenStreetMap 圖磚及 Google Maps 導航仍為即時外部服務。詳見 docs/asset-localization-20261201.json；正式站由使用者上傳，實體 iPhone 尚未驗收。

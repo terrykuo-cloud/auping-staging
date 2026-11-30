@@ -75,7 +75,7 @@
       // Source-proven variant image from authored 1M product page takes precedence when available.
       const fallbackSrc = galleryImg.getAttribute('src');
       const fallbackSrcset = galleryImg.getAttribute('srcset');
-      const officialSrc = 'https://shop.auping.com/media/catalog/product/e/i/eiyq5a-ad7804d9a30d274038c565a457c5e53c_1.png';
+      const officialSrc = '/auping-staging/assets/local-assets/catalog-option.png';
       // Keep the existing locally-hosted Original artwork visible while the
       // actual 1M detail-page image is preloaded. A lazy external image assigned
       // to a page-2-only card can remain blank during the first mobile paint.

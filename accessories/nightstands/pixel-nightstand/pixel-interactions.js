@@ -3,7 +3,7 @@
   const MEDIA = {
     "Blush":"https://shop.auping.com/media/catalog/product/b/l/blush.jpg",
     "Burgundy":"https://shop.auping.com/media/catalog/product/b/u/burgundy.jpg",
-    "Deep black":"https://shop.auping.com/media/catalog/product/d/e/deep_black.jpg",
+    "Deep black":"/auping-staging/assets/light-catalog/images/e10458ca5ee546e22d9ed362a20e.webp",
     "Mustard":"https://shop.auping.com/media/catalog/product/m/u/mustard.jpg",
     "Pastille green":"https://shop.auping.com/media/catalog/product/p/a/pastille_green.jpg",
     "Pine green":"https://shop.auping.com/media/catalog/product/p/i/pine_green.jpg",
