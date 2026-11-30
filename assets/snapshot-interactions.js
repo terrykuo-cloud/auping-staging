@@ -54,6 +54,7 @@
 
   // Desktop/mobile navigation ownership moved to RC7.
   function armVideo(video, index) {
+    if(video.dataset.aupingVideoOwner)return;
     if (video.dataset.aupingVideoReady) return;
     video.dataset.aupingVideoReady = '1';
 
@@ -133,7 +134,7 @@
   }
 
   function enableVideos() {
-    const videos = [...document.querySelectorAll('video')];
+    const videos = [...document.querySelectorAll('video:not([data-auping-video-owner])')];
     if (!videos.length) return;
     videos.forEach(armVideo);
 
@@ -186,6 +187,7 @@
     catch { return source.split('/').pop()?.split('?')[0] || ''; }
   };
   function preparePoster(video, index) {
+    if(video.dataset.aupingVideoOwner)return;
     if (video.dataset.aupingPosterReady === 'true') return;
     video.dataset.aupingPosterReady = 'true';
     const file = mediaFile(video);
@@ -448,7 +450,7 @@
   // No injected sound button. Use the existing <video controls> native UI.
   function videoPass() {
     document.querySelectorAll('section[data-section="VideoPlayer"] video').forEach(v => {
-      if (v.dataset.aupingHumanQaAudioReady) return;
+      if (v.dataset.aupingVideoOwner || v.dataset.aupingHumanQaAudioReady) return;
       v.dataset.aupingHumanQaAudioReady = 'native-controls-v12';
       v.controls = true;
       v.setAttribute('controls', '');

@@ -349,3 +349,8 @@ Noble 原本已是 /beds/ ModelSlider 第五項，桌面版因既有 setupModelS
 ## 2026-11-16 台灣社群頁尾
 
 僅移除頁尾 Facebook 與 Pinterest 項目，Instagram 改連 https://www.instagram.com/auping_tw/。所有 main 與其他頁尾連結保留，不改共用控制器或樣式。見 docs/taiwan-social-footer-20261116.json。
+
+
+## 2026-12-01 全站影片修復（進行中）
+
+原生影片明確標記 data-auping-video-owner="native-v1" 後，由 assets/auping-shared/video-player-v1.js 唯一控制播放封面與按鈕。snapshot 的 source/observer/poster/videoPass 跳過這些節點；不新增全域 click handler。首頁、寢具 shadow、床墊技術彈窗與 circular 既有 owner 保留。22 頁套用；完整影片來源清冊與實測狀態見 docs/video-repair-20261201.json。素材本地化及全路由 currentTime 驗證尚在進行，不能宣告全站 PASS。
