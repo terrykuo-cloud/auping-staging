@@ -356,3 +356,5 @@ Noble 原本已是 /beds/ ModelSlider 第五項，桌面版因既有 setupModelS
 原生影片明確標記 data-auping-video-owner="native-v1" 後，由 assets/auping-shared/video-player-v1.js 唯一控制播放封面與按鈕。snapshot 的 source/observer/poster/videoPass 跳過這些節點；不新增全域 click handler。首頁、寢具 shadow、床墊技術彈窗與 circular 既有 owner 保留。22 頁套用；完整影片來源清冊與實測狀態見 docs/video-repair-20261201.json。素材本地化及全路由 currentTime 驗證尚在進行，不能宣告全站 PASS。
 
 影片本地化：30 頁影片來源與 11 張 poster 改至 assets/local-videos；保留原內容、時長與音軌，H.264/AAC 網頁版本上限 1280px。snapshot 僅使用同源 MP4，移除其他 GitHub 帳戶的影片 fallback。既有 Ventex MP4 音訊轉 AAC。來源與 SHA-256 見 docs/video-local-assets-20261201.json。完整上線播放驗證尚待完成。
+
+影片驗證收據：6e8d5df5 測試站部署成功。61 個檔案解碼及線上 HTTP206 通過，30 頁的 65 個頁面影片＋3 個床墊彈窗影片均確認 currentTime 前進。1440 桌機全路由；390/440 手機尺寸按播放器家族檢查，實體 iPhone Safari 尚未驗收。首頁與寢具沿用專屬按鈕，床墊 decorative preview 沿用 viewport autoplay。正式站未更新；其他圖片/srcset/字型及外部腳本本地化仍待處理。詳見 docs/video-repair-20261201.json。

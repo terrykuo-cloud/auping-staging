@@ -37,7 +37,7 @@
   "EXISTING_ACCEPTANCE": "Preserve essential layout, home and bedding owners, feature modal, RC7 navigation/readmore and sliders.",
   "OFFICIAL_TRUTH": "54 exact existing remote sources checked HTTP200 video/mp4; no substitutions. CurrentTime validation pending.",
   "MINIMAL_PATCH": "Explicit data-auping-video-owner opt-in native owner only for unowned lightDOM; existing snapshot skips annotated nodes. Existing shadow/home/modal owners retained. Download same sources with provenance; web optimized derivatives retain duration/audio.",
-  "REGRESSION_AND_RECEIPT": "Test all video elements source decoding and click/play/time advance; desktop/mobile; report limitations honestly.",
+  "REGRESSION_AND_RECEIPT": "61 unique video files decode successfully and serve HTTP206 video/mp4. 30 routes / 68 video positions advance in staging browser. Mobile family checks at390/440; physical Safari pending. Formal site untouched.",
   "blobs": {
     "about-auping/proudly-manufactured-netherlands/index.html": "ee1acc3f3153c1a49ad62b774b32fc8a258f339a",
     "about-auping/sustainability/35-million-mattresses/index.html": "a39eaa0cd40b848c1df8432b16ec8a3902c865a2",
@@ -70,9 +70,10 @@
     "stories/circularity/index.html": "7081ae3f9e3f4abc04db4a612579365894c2746f",
     "stories/please-have-seat/index.html": "e02da08ce8dfe6d3d37b6857d613c380ff518143",
     "assets/snapshot-interactions.js": "81a309df1def2180f4591e0842da7e76666aaf9f",
-    "AGENTS.md": "c206abea49a8e9d443bab140a50f0fcd476c3b63"
+    "AGENTS.md": "c206abea49a8e9d443bab140a50f0fcd476c3b63",
+    "assets/light-catalog/media/e9b877417b0f4a580bed30e01448.mp4": "1c82f429e25403aac910667859e9950032642134"
   },
-  "phase": "Local video files prepared; hosted full-route playback verification pending",
+  "phase": "Video localization and playback verification completed on staging",
   "newOwner": "assets/auping-shared/video-player-v1.js only video[data-auping-video-owner=\"native-v1\"], excludes template/shadow/home/modal/circular existing owners",
   "patchedPages": [
     "about-auping/proudly-manufactured-netherlands/index.html",
@@ -115,5 +116,948 @@
       "paused": false,
       "currentTime": 0.407647
     }
-  ]
+  ],
+  "localChecks": {
+    "videoElements": 68,
+    "pages": 30,
+    "uniqueLocalVideos": 61,
+    "decodeFailures": 0,
+    "externalVideoReferences": 0,
+    "trackedBytes": 984707031
+  },
+  "decode": [
+    {
+      "path": "assets/local-videos/1e148dd8972b04e0.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/7480e6aae2a1ed61.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/002b81bab9748360.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/36e4576364cf4433.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/96d20907b0a0d86e.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/a0aaf4f2f458aad0.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/6e80d5bc1a41bbfb.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/bda606987b7ecc9f.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/b6b8f531ef9a1644.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/a6a0f5e03b3978db.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/7da2b7162d969bd3.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/ac6d416cb5ff3944.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/b5ad8c830f65c989.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/f3eca857e9d122d0.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/724c4dfb2eb8fa2e.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/0f25fe3bbc2ff962.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/081c3b51fb8d19c4.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/d60baf933a64aeb6.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/14947008e928e042.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/b80e24115f2b4ee9.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/320eb0cc04ca7a7a.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/dddd103d694b585f.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/128858b9bf6706dc.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/7ca789dc35dce85d.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/7f3ed79dd431fbff.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/19984ebdf4250ab3.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/fa51b3b5b0f9897f.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/b6de41705834cf7b.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/80440ffbe0dbf9bb.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/a4d48f5edb76bcf9.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/5dfca41028b06400.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/774fb988db63ba3e.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/5fc802b0c06f1f94.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/868e431274d01da2.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/c77a071649d24553.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/c87b23264e7ee897.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/d77bf46c2507253a.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/5ac5cd9a84f4eb1c.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/1474c8e7f88e0f7a.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/8fd5e0d2d0cd3cdd.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/73d125900698e888.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/85e15fec2dee3ed0.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/c52905eb8d766d5e.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/2a7be2063982a32f.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/1c887ed4fb0aa061.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/e725668951b61512.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/dc36f6ae12af2d7a.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/1f3e85fb8e459792.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/05f72cf2c5633ed5.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/9c4b2dd28766336d.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/53583778a74db8a0.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/c24954889e86c3e7.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/63a85c1538171a73.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/local-videos/55b064886673d4d9.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/927e13502742db5ff7e642b84de9.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/193fbd75c0b38f98e24babb9116b.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/2c7f60394e11ffca478b4cf3324f.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/e9b877417b0f4a580bed30e01448.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/2a7be2063982a32f62c283deeca6.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/light-catalog/media/1c887ed4fb0aa061cf0eeca786c3.mp4",
+      "pass": true
+    },
+    {
+      "path": "assets/finalv2-mattresses-20261021/circular-mattresses.mp4",
+      "pass": true
+    }
+  ],
+  "verifiedCommit": "6e8d5df59ff7ec8b5be3777b4bae7801f6a4a144",
+  "desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "routes": [
+      {
+        "route": "bed-linen/",
+        "currentTimes": [
+          15.018,
+          10,
+          15.018,
+          10.333333
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "bed-bases/",
+        "currentTimes": [
+          2.291901,
+          2.27477
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/",
+        "currentTimes": [
+          0.915633
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "bed-linen/duvet-covers/white-lines-satin-duvet-cover/",
+        "currentTimes": [
+          0.194589
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "about-auping/proudly-manufactured-netherlands/",
+        "currentTimes": [
+          0.217396
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "about-auping/sustainability/35-million-mattresses/",
+        "currentTimes": [
+          0.217568,
+          0.2176,
+          0.177607
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "about-auping/sustainability/recycling/",
+        "currentTimes": [
+          0.233223,
+          0.20421
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "about-auping/sustainability/solar-panels/",
+        "currentTimes": [
+          0.184113
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "customer-service/auping-revive-support/",
+        "currentTimes": [
+          0.176945
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "customer-service/smartbase-support/instruction-videos/",
+        "currentTimes": [
+          0.274172,
+          0.254235,
+          0.214195,
+          0.194198
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "",
+        "currentTimes": [
+          7.012712
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "klantenservice/auping-smart-base-videos/",
+        "currentTimes": [
+          1.80646,
+          1.806776,
+          1.806778,
+          1.806773,
+          1.806784,
+          1.726779,
+          0.726776,
+          0.546776,
+          0.406777,
+          0.386776,
+          0.246776,
+          0.119505
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "mattresses/elite-mattress/",
+        "currentTimes": [
+          0.531011,
+          0.5732,
+          0.531584
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "mattresses/elysium-mattress/",
+        "currentTimes": [
+          0.538116,
+          0.5786,
+          0.497473
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "mattresses/evolve-mattress/",
+        "currentTimes": [
+          0.415542,
+          0.3332,
+          0.388361
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "mattresses/two-mattress/",
+        "currentTimes": [
+          0.333855,
+          0.281351,
+          0.247059
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "news/auping-stood-up-to-help-fight-the-coronavirus/",
+        "currentTimes": [
+          0.152981
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "news/importance-mental-rest/",
+        "currentTimes": [
+          0.181999
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "news/transforming-mattress-recycling-closing-loop-auping-niagar-wellman-international-and-twe/",
+        "currentTimes": [
+          0.133956
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "stories/body-types/",
+        "currentTimes": [
+          0.11954,
+          0.351992
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "stories/circularity/",
+        "currentTimes": [
+          0.117714
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "stories/please-have-seat/",
+        "currentTimes": [
+          0.115312
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "mattresses/",
+        "currentTimes": [
+          2.957112,
+          2.249131,
+          2.322151,
+          2.611037,
+          0.101069
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "home-preview/",
+        "currentTimes": [
+          0.668673
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/auronde/",
+        "currentTimes": [
+          0.243
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/essential/",
+        "currentTimes": [
+          0.211829
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/noa/",
+        "currentTimes": [
+          0.213092
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/noble/",
+        "currentTimes": [
+          0.221124
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "beds/original/",
+        "currentTimes": [
+          0.212447
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      },
+      {
+        "route": "bed-bases-preview/",
+        "currentTimes": [
+          0.287861,
+          0.247946
+        ],
+        "mediaErrors": 0,
+        "sameOrigin": true
+      }
+    ],
+    "videoPositions": 65,
+    "modalPositions": [
+      {
+        "index": 0,
+        "time": 0.3998
+      },
+      {
+        "index": 1,
+        "time": 0.457464
+      },
+      {
+        "index": 2,
+        "time": 0.278692
+      }
+    ],
+    "method": "UI play buttons and native keyboard controls; observed currentTime progression and readyState. All 68 positions tested. This is not full-length human viewing."
+  },
+  "mobile": {
+    "width390": {
+      "routes": [
+        "beds/auronde/",
+        "beds/essential/",
+        "bed-bases/",
+        "about-auping/sustainability/35-million-mattresses/",
+        "mattresses/two-mattress/"
+      ],
+      "result": "Playback progress verified"
+    },
+    "width440": {
+      "routes": [
+        "mattresses/",
+        "bed-linen/"
+      ],
+      "result": "Feature dialog playback and close verified; three bedding play buttons advance. Screenshot verified dialog fits viewport. Decorative hero is intentionally hidden by existing mobile layout."
+    },
+    "limits": "Responsive desktop browser checks; physical iPhone Safari not tested. Not every route repeated at both mobile widths."
+  },
+  "hostedHealth": [
+    {
+      "path": "assets/local-videos/1e148dd8972b04e0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/14457609"
+    },
+    {
+      "path": "assets/local-videos/002b81bab9748360.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11588401"
+    },
+    {
+      "path": "assets/local-videos/7480e6aae2a1ed61.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/18890721"
+    },
+    {
+      "path": "assets/local-videos/a0aaf4f2f458aad0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/800968"
+    },
+    {
+      "path": "assets/local-videos/36e4576364cf4433.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/24958617"
+    },
+    {
+      "path": "assets/local-videos/96d20907b0a0d86e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12458849"
+    },
+    {
+      "path": "assets/local-videos/6e80d5bc1a41bbfb.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1693422"
+    },
+    {
+      "path": "assets/local-videos/a6a0f5e03b3978db.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4140513"
+    },
+    {
+      "path": "assets/local-videos/7da2b7162d969bd3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2731074"
+    },
+    {
+      "path": "assets/local-videos/ac6d416cb5ff3944.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1722158"
+    },
+    {
+      "path": "assets/local-videos/b6b8f531ef9a1644.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/6674560"
+    },
+    {
+      "path": "assets/local-videos/f3eca857e9d122d0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3038836"
+    },
+    {
+      "path": "assets/local-videos/724c4dfb2eb8fa2e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1844727"
+    },
+    {
+      "path": "assets/local-videos/081c3b51fb8d19c4.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1542581"
+    },
+    {
+      "path": "assets/local-videos/bda606987b7ecc9f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/35285403"
+    },
+    {
+      "path": "assets/local-videos/b5ad8c830f65c989.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2324604"
+    },
+    {
+      "path": "assets/local-videos/0f25fe3bbc2ff962.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1344628"
+    },
+    {
+      "path": "assets/local-videos/d60baf933a64aeb6.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11332270"
+    },
+    {
+      "path": "assets/local-videos/14947008e928e042.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/20786946"
+    },
+    {
+      "path": "assets/local-videos/dddd103d694b585f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4753444"
+    },
+    {
+      "path": "assets/local-videos/320eb0cc04ca7a7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12896873"
+    },
+    {
+      "path": "assets/local-videos/7ca789dc35dce85d.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3877183"
+    },
+    {
+      "path": "assets/local-videos/b80e24115f2b4ee9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11538172"
+    },
+    {
+      "path": "assets/local-videos/7f3ed79dd431fbff.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/6896477"
+    },
+    {
+      "path": "assets/local-videos/128858b9bf6706dc.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/8941947"
+    },
+    {
+      "path": "assets/local-videos/80440ffbe0dbf9bb.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2148822"
+    },
+    {
+      "path": "assets/local-videos/fa51b3b5b0f9897f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4153350"
+    },
+    {
+      "path": "assets/local-videos/a4d48f5edb76bcf9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1844421"
+    },
+    {
+      "path": "assets/local-videos/b6de41705834cf7b.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2170809"
+    },
+    {
+      "path": "assets/local-videos/5dfca41028b06400.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4678459"
+    },
+    {
+      "path": "assets/local-videos/774fb988db63ba3e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3958468"
+    },
+    {
+      "path": "assets/local-videos/868e431274d01da2.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2492599"
+    },
+    {
+      "path": "assets/local-videos/5fc802b0c06f1f94.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5214888"
+    },
+    {
+      "path": "assets/local-videos/c77a071649d24553.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4015829"
+    },
+    {
+      "path": "assets/local-videos/19984ebdf4250ab3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3858413"
+    },
+    {
+      "path": "assets/local-videos/c87b23264e7ee897.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3071832"
+    },
+    {
+      "path": "assets/local-videos/5ac5cd9a84f4eb1c.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3010079"
+    },
+    {
+      "path": "assets/local-videos/8fd5e0d2d0cd3cdd.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3483583"
+    },
+    {
+      "path": "assets/local-videos/d77bf46c2507253a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2373696"
+    },
+    {
+      "path": "assets/local-videos/1474c8e7f88e0f7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4996878"
+    },
+    {
+      "path": "assets/local-videos/73d125900698e888.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4495620"
+    },
+    {
+      "path": "assets/local-videos/85e15fec2dee3ed0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1414293"
+    },
+    {
+      "path": "assets/local-videos/c52905eb8d766d5e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/424000"
+    },
+    {
+      "path": "assets/local-videos/2a7be2063982a32f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/247636"
+    },
+    {
+      "path": "assets/local-videos/1c887ed4fb0aa061.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1092408"
+    },
+    {
+      "path": "assets/local-videos/e725668951b61512.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3445979"
+    },
+    {
+      "path": "assets/local-videos/1f3e85fb8e459792.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12031544"
+    },
+    {
+      "path": "assets/local-videos/dc36f6ae12af2d7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2761145"
+    },
+    {
+      "path": "assets/local-videos/9c4b2dd28766336d.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/27628636"
+    },
+    {
+      "path": "assets/local-videos/c24954889e86c3e7.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5195723"
+    },
+    {
+      "path": "assets/local-videos/53583778a74db8a0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/16072605"
+    },
+    {
+      "path": "assets/local-videos/55b064886673d4d9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5101666"
+    },
+    {
+      "path": "assets/light-catalog/media/927e13502742db5ff7e642b84de9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/10112473"
+    },
+    {
+      "path": "assets/local-videos/05f72cf2c5633ed5.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/48851239"
+    },
+    {
+      "path": "assets/light-catalog/media/193fbd75c0b38f98e24babb9116b.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/501533"
+    },
+    {
+      "path": "assets/light-catalog/media/2a7be2063982a32f62c283deeca6.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1685671"
+    },
+    {
+      "path": "assets/light-catalog/media/2c7f60394e11ffca478b4cf3324f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5729616"
+    },
+    {
+      "path": "assets/light-catalog/media/e9b877417b0f4a580bed30e01448.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1353158"
+    },
+    {
+      "path": "assets/light-catalog/media/1c887ed4fb0aa061cf0eeca786c3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/9682689"
+    },
+    {
+      "path": "assets/local-videos/63a85c1538171a73.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/36715479"
+    },
+    {
+      "path": "assets/finalv2-mattresses-20261021/circular-mattresses.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/51777876"
+    }
+  ],
+  "remainingScope": "Non-video images/srcset/fonts/external scripts still require a separate localization pass. No production site changes."
 }
