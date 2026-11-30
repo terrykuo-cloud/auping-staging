@@ -1,0 +1,494 @@
+{
+  "pages": 30,
+  "videoElements": 68,
+  "uniqueLocalVideos": 61,
+  "externalVideoReferences": 0,
+  "localized": [
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-04/auping_fabrieksvideo_clean.mp4",
+      "path": "assets/local-videos/1e148dd8972b04e0.mp4",
+      "bytes": 14457609,
+      "duration": 90.005,
+      "durationDelta": 0.0049999999999954525,
+      "audioPreserved": true,
+      "sha256": "b59c9d11ffa6cdf473c305492bc70c7e2dfe83e81cf023667997a016f3575091"
+    },
+    {
+      "url": "https://cdn.static.auping.com/NL/Awareness_campagne/EN/lowres/Auping_en_subs_low-res.mp4",
+      "path": "assets/local-videos/7480e6aae2a1ed61.mp4",
+      "bytes": 18890721,
+      "duration": 109.568,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "0b8819b0542aedcfa879580782adac097d850e3e3263939673584f06eddc133f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-11/auping_cutdown_1920x1080_subs_eng_1.mp4",
+      "path": "assets/local-videos/002b81bab9748360.mp4",
+      "bytes": 11588401,
+      "duration": 77.08,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "37b7b1ca4e88dfff01989ebc6f62d9c5267899978017246e561425376db0173f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-05/auping_evolve_eng_subs-1.mp4",
+      "path": "assets/local-videos/36e4576364cf4433.mp4",
+      "bytes": 24958617,
+      "duration": 217.322,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "0f5196892fbd97f90eb25a4af5176862e302ca721f7c373a18c983303870f87c"
+    },
+    {
+      "url": "https://cdn.static.auping.com/NL/Awareness_campagne/EN/lowres/Auping-70S-Final-En-2_low_res.mp4",
+      "path": "assets/local-videos/96d20907b0a0d86e.mp4",
+      "bytes": 12458849,
+      "duration": 75.008,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "c917f6f044dea97a1c4f54c1056ef1dcad71af2af162257244de6696c0844fba"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/auping_smartbase_adjustable_a420_1920x1080_1.mp4",
+      "path": "assets/local-videos/a0aaf4f2f458aad0.mp4",
+      "bytes": 800968,
+      "duration": 15.04,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "8bdfdf3e167d1657fa226f5a8a402057f17c2b7c26ab47a8fcef8c56d5fd7a25"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/auping-fabriek-bedbodem_1.mp4",
+      "path": "assets/local-videos/6e80d5bc1a41bbfb.mp4",
+      "bytes": 1693422,
+      "duration": 21.525,
+      "durationDelta": 0.0009999999999976694,
+      "audioPreserved": true,
+      "sha256": "34ff6f2b8bbafd59d1c0f4a8976956af35e1a58a11c6b80ebe44f2dfd0f35de7"
+    },
+    {
+      "url": "https://static.auping.com/NL/Awareness_campagne/NL/lowres/191203 Auping Imm Verkleint_low-res.mp4",
+      "path": "assets/local-videos/bda606987b7ecc9f.mp4",
+      "bytes": 35285403,
+      "duration": 197.696,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "f0e9aec9a04052ba181032a16b0f246b6ea9901ddfc78f8ad0f31202d0d2b409"
+    },
+    {
+      "url": "https://static.auping.com/EN/Circularity/03-Auping_Zonnepanelen_EN.mp4",
+      "path": "assets/local-videos/b6b8f531ef9a1644.mp4",
+      "bytes": 6674560,
+      "duration": 26.16,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "8dd34e55203f3ab9bff92ea22ab1f5d01e6bd864585170bdf79d309634baae3b"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-09/DBO%20FINAL%20VIDEO%203.mp4",
+      "path": "assets/local-videos/a6a0f5e03b3978db.mp4",
+      "bytes": 4140513,
+      "duration": 18.282,
+      "durationDelta": 0.013000000000001677,
+      "audioPreserved": true,
+      "sha256": "d78ead42a03c2d29aa8c5cdc821ec337f2e01c87a3884c1a6fb715e199fa2a3b"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/video_banner_-_middle_page.mp4",
+      "path": "assets/local-videos/7da2b7162d969bd3.mp4",
+      "bytes": 2731074,
+      "duration": 15.018,
+      "durationDelta": 0.018000000000000682,
+      "audioPreserved": true,
+      "sha256": "19ee0e9f14e20cf65db0831872204a029f72fd04ae1551f3a4b29a3afab13b05"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/DEKBED%20FINAL%20VIDEO_zonderaudio.mp4",
+      "path": "assets/local-videos/ac6d416cb5ff3944.mp4",
+      "bytes": 1722158,
+      "duration": 10,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "a8045eb80ebfdaece0c5e720e8c60f1a161dd3c5d1c513802f100a04afcaa957"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2025-04/auronde_oak.mp4",
+      "path": "assets/local-videos/b5ad8c830f65c989.mp4",
+      "bytes": 2324604,
+      "duration": 29.162,
+      "durationDelta": 0.0009999999999976694,
+      "audioPreserved": true,
+      "sha256": "f26de1a7b75c839b05ad83685867e2cd5d7826135a36a31441c2203c1d5d66bf"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/low_banner_-_movie_making_the_bed.mp4",
+      "path": "assets/local-videos/f3eca857e9d122d0.mp4",
+      "bytes": 3038836,
+      "duration": 15.018,
+      "durationDelta": 0.018000000000000682,
+      "audioPreserved": true,
+      "sha256": "ec3a5018e5c28dbb5f5f35272c85f37aa8bfe448b12d1a112b4a8e9ad42e58c9"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2023-04/auping-original-bed_1920_.mp4",
+      "path": "assets/local-videos/724c4dfb2eb8fa2e.mp4",
+      "bytes": 1844727,
+      "duration": 15.018,
+      "durationDelta": 0.018000000000000682,
+      "audioPreserved": true,
+      "sha256": "1bf21fda220ef92ec0f9fe4eeae0a015bed8cacc6720db3bd7bf44708d0683b7"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2024-08/Essential%20Sand%20Beige%20Video.mp4",
+      "path": "assets/local-videos/0f25fe3bbc2ff962.mp4",
+      "bytes": 1344628,
+      "duration": 30.020998,
+      "durationDelta": 0.02099799999999874,
+      "audioPreserved": true,
+      "sha256": "acbdb67aff221c784e2ae8f68d4b7aeb987e580cb362baf040364199034d0b8f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/eng_linen_covers.mp4",
+      "path": "assets/local-videos/081c3b51fb8d19c4.mp4",
+      "bytes": 1542581,
+      "duration": 10.333333,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "d80ae91ba0fe328eb77483918abce07d1ca59a8e812fc2b881cf25dcde7f72de"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-02/auping_noa_eng_small.mp4",
+      "path": "assets/local-videos/d60baf933a64aeb6.mp4",
+      "bytes": 11332270,
+      "duration": 104,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "30aa51e21b80a0ad607eccc9c79ab70121a4024988ce81489412ba3d17a97377"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2023-02/aupingnoble-1920x1080-small_1_0.mp4",
+      "path": "assets/local-videos/14947008e928e042.mp4",
+      "bytes": 20786946,
+      "duration": 168.938,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "808665e1734df1e351f9260f02579b276373d1eedb117caf50732abd3c49856f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2023-06/auping_revive_instructions_v3-1x.mp4",
+      "path": "assets/local-videos/b80e24115f2b4ee9.mp4",
+      "bytes": 11538172,
+      "duration": 117.29,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "9e740a1e54116a78a071b3a065dd7b1452ee239beb29490e6a7071814d13a658"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-06/instructievideo_auping_smartbase_installatie1_0.mp4",
+      "path": "assets/local-videos/320eb0cc04ca7a7a.mp4",
+      "bytes": 12896873,
+      "duration": 187.52,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "661f231f98b22824bea39207c32bcea18106d780c8d7521ca0755f9234e2cbc8"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-06/instructievideo_smartbase_smartalarm_sm1.mp4",
+      "path": "assets/local-videos/dddd103d694b585f.mp4",
+      "bytes": 4753444,
+      "duration": 83.648,
+      "durationDelta": 0.007999999999995566,
+      "audioPreserved": true,
+      "sha256": "81f700ad5781aadaaabe863582944c6e319b3d088396081e2b233a18f8819ce4"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-06/instructievideo_smartbase_bedienen_sm1.mp4",
+      "path": "assets/local-videos/128858b9bf6706dc.mp4",
+      "bytes": 8941947,
+      "duration": 150.57,
+      "durationDelta": 0.009999999999990905,
+      "audioPreserved": true,
+      "sha256": "aa6b3adcb990a1e2de8caa30ef4562dd2b7ecb45b3b5239570825f231405d10e"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-06/instructievideo_smartbase_antisnore_sm1_0.mp4",
+      "path": "assets/local-videos/7ca789dc35dce85d.mp4",
+      "bytes": 3877183,
+      "duration": 70.293,
+      "durationDelta": 0.01300000000000523,
+      "audioPreserved": true,
+      "sha256": "9dc35ba8a2439f8cd938f0d6d1aae22eae8a36c24925c4bfc0045f7d63871956"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/upgrade_set_0.mp4",
+      "path": "assets/local-videos/7f3ed79dd431fbff.mp4",
+      "bytes": 6896477,
+      "duration": 66.453,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "9f65f90afde6864a0d3e9458c79fdcaa69bcf5a1dedfc02252400e1ce42e4058"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/connect_remote.mp4",
+      "path": "assets/local-videos/19984ebdf4250ab3.mp4",
+      "bytes": 3858413,
+      "duration": 53.76,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "0c5be070932577eed072a24541921dce3d8c9d01c0ce655d2c10a9f2e13e8ddf"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/onboarding_app.mp4",
+      "path": "assets/local-videos/fa51b3b5b0f9897f.mp4",
+      "bytes": 4153350,
+      "duration": 75.498,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "d461064ec3c34f5adcc098cb33ced851d18e5ccb39cc19dada0be03a70ba15ea"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/hard_reset_0.mp4",
+      "path": "assets/local-videos/b6de41705834cf7b.mp4",
+      "bytes": 2170809,
+      "duration": 35.2,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "a873b2a2bcf081320f27a08812bf867c636aa913e71828b5ed5325ce2ef5faac"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/factory_settings.mp4",
+      "path": "assets/local-videos/80440ffbe0dbf9bb.mp4",
+      "bytes": 2148822,
+      "duration": 35.605,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "dfd72aabc9d91accf40e3679eb90edcd4bc2f05e51316f9ff2cdc93ecf4dad9c"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/all_down.mp4",
+      "path": "assets/local-videos/a4d48f5edb76bcf9.mp4",
+      "bytes": 1844421,
+      "duration": 32.17,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "4ab472e07cf61ab7b3ac33394d9ff9daaebf7544a322984b4a691203624a2be2"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/smart_alarm_0.mp4",
+      "path": "assets/local-videos/5dfca41028b06400.mp4",
+      "bytes": 4678459,
+      "duration": 79.402,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "634f32d4c0713cbfc1e37ed74250a9e72367be3c14a59ebb6eabe78f0c6d166b"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/anti-snore.mp4",
+      "path": "assets/local-videos/774fb988db63ba3e.mp4",
+      "bytes": 3958468,
+      "duration": 66.56,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "8ea9400adfcc47b0349a5d67877b97d8c90ad030f24579b250ee1ef5c5d05720"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-12/auping_cutdown_1_eng_1.mp4",
+      "path": "assets/local-videos/5fc802b0c06f1f94.mp4",
+      "bytes": 5214888,
+      "duration": 71.08,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "0d434e10bc5d647e71b2fd7963273076f324e2dffcd407e48144daf4a45222fb"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/memory_app_0.mp4",
+      "path": "assets/local-videos/868e431274d01da2.mp4",
+      "bytes": 2492599,
+      "duration": 41.216,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "78d2aacc38dee3bc2f7f5636ecfc30aa17c193eb93947087d4517fbf112ed0dc"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/operate_app.mp4",
+      "path": "assets/local-videos/c77a071649d24553.mp4",
+      "bytes": 4015829,
+      "duration": 63.018,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "d859a7eaa853aef5e335c8157ab799ef3dc59550b6ed40134be586b16cea7d1a"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2024-07/703-0745_auping_mattress-structure_elite_text_eng_def.mp4",
+      "path": "assets/local-videos/c87b23264e7ee897.mp4",
+      "bytes": 3071832,
+      "duration": 40,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "3a78cc77b9bbf035cadf0b60f1821c1f9d9a164d91a70be07c044233157e4e02"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/memory_remote_0.mp4",
+      "path": "assets/local-videos/d77bf46c2507253a.mp4",
+      "bytes": 2373696,
+      "duration": 36.608,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "47b36440ac88fa72e89626ebba68a5d197c9e68c21ea0dc1d7aa045f37295d93"
+    },
+    {
+      "url": "https://cdn.api.auping.com/sites/default/files/2022-09/2bodytypes1matras.mp4",
+      "path": "assets/local-videos/5ac5cd9a84f4eb1c.mp4",
+      "bytes": 3010079,
+      "duration": 5.08,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "52c5cb61159ec31bc03610d1d2da6623437199fa872142a773c2e5a99a263de1"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-10/operate_remote.mp4",
+      "path": "assets/local-videos/1474c8e7f88e0f7a.mp4",
+      "bytes": 4996878,
+      "duration": 72.96,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "a6f63272117c3d7e6cfc7b0ac0202393cbb3ff7cb5062650f3362a35243ef564"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2024-07/703-0745_auping_mattress-structure_evolve_text_eng_def.mp4",
+      "path": "assets/local-videos/8fd5e0d2d0cd3cdd.mp4",
+      "bytes": 3483583,
+      "duration": 40,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "8e6fe60a1741bf1783abae5005b6947d2186eb74be8f342cfff8573ad26f35bb"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2024-07/703-0745_auping_mattress-structure_elysium_text_eng_def.mp4",
+      "path": "assets/local-videos/73d125900698e888.mp4",
+      "bytes": 4495620,
+      "duration": 56,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "f3b1a9ed8c4a04b353edb36282a101f0d7cf17968c4751870a13d3908e02593e"
+    },
+    {
+      "url": "https://shop.auping.com/media/catalog/product/t/w/two_low.mp4",
+      "path": "assets/local-videos/85e15fec2dee3ed0.mp4",
+      "bytes": 1414293,
+      "duration": 7.168,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "b1db21c46bcb9da6a69002a0d5eb683c7956453f781d54cdda3a95214dcbb4f6"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-11/Ventex_426x494_2.mp4",
+      "path": "assets/local-videos/c52905eb8d766d5e.mp4",
+      "bytes": 424000,
+      "duration": 7.64,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "cf8f9ebd5ac38a8f8643e7be4bfa7897ebd0f49d1872f6b78f9054f887a91f13"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2025-12/Auping%20-%20Pocketsprings%20-%20V4%20-%20426x494.mp4",
+      "path": "assets/local-videos/2a7be2063982a32f.mp4",
+      "bytes": 247636,
+      "duration": 11.456,
+      "durationDelta": 0.016000000000000014,
+      "audioPreserved": true,
+      "sha256": "e7f22215e3d9903b698507c38ee25a3bd30eef42e093082fff25b84948a2287f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2025-07/duurzame_kwaliteit_video1.mp4",
+      "path": "assets/local-videos/1c887ed4fb0aa061.mp4",
+      "bytes": 1092408,
+      "duration": 14.933,
+      "durationDelta": 0.016332999999999487,
+      "audioPreserved": true,
+      "sha256": "bcc04fe9c4b367143444c9107a3f1dd215030784335eb830abcf361df4e9ded4"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/auping_mattress-structure_two.mp4",
+      "path": "assets/local-videos/e725668951b61512.mp4",
+      "bytes": 3445979,
+      "duration": 46.016,
+      "durationDelta": 0.015999999999998238,
+      "audioPreserved": true,
+      "sha256": "c60822fb551505303b507fd333c3dadc068470d9aecab7fe482810b5b2feac2f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-03/Auping_20s_16x9_OLV_ENG_subs.mp4",
+      "path": "assets/local-videos/dc36f6ae12af2d7a.mp4",
+      "bytes": 2761145,
+      "duration": 20.015011,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "a887c3920f4febdad44391ef3d4679d7b3e944dde292095ebce3e7fd7741476b"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2026-10/auping_recycle_circular_mattress_cutdown_1920x1080_subs_eng_1.mp4",
+      "path": "assets/local-videos/1f3e85fb8e459792.mp4",
+      "bytes": 12031544,
+      "duration": 77.08,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "c24afa9f7d9e41014694fdaf77107124a53088e22046495163f36bcbbf8086bc"
+    },
+    {
+      "url": "https://cdn.static.auping.com/EN/Corona/Auping_Docu_Facemasks_Final.mp4",
+      "path": "assets/local-videos/05f72cf2c5633ed5.mp4",
+      "bytes": 48851239,
+      "duration": 407.082,
+      "durationDelta": 0.0020000000000095497,
+      "audioPreserved": true,
+      "sha256": "a3c3ed8842810060f998ac207589a1d7099883dc503b2607ce84b14067c02187"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2024-07/closing-the-loop-v3-subs_1.mp4",
+      "path": "assets/local-videos/9c4b2dd28766336d.mp4",
+      "bytes": 27628636,
+      "duration": 183.68,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "388fbe0b2fb21263f4af0d4716bb18fc61fca05a0a6a10d72f923b52885bcc03"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-04/Animation%20Auping%20-%20Long_ENG.mp4",
+      "path": "assets/local-videos/53583778a74db8a0.mp4",
+      "bytes": 16072605,
+      "duration": 178.04,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "ca5b7dba8600d0c0e045c3ccf55e7036e56edecf23be6bf593d85a9b5d3e8753"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-04/auping_cutdown_2_eng.mp4",
+      "path": "assets/local-videos/c24954889e86c3e7.mp4",
+      "bytes": 5195723,
+      "duration": 56.08,
+      "durationDelta": 0,
+      "audioPreserved": true,
+      "sha256": "0da8de94cca8f2583d957d31fecc2b4525816e0c70197f84b6881e044514b8dc"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2022-04/191203_auping_evolve_v13_broll-lowres.mp4",
+      "path": "assets/local-videos/63a85c1538171a73.mp4",
+      "bytes": 36715479,
+      "duration": 197.696,
+      "durationDelta": 0.015999999999991132,
+      "audioPreserved": true,
+      "sha256": "4d5369272c765317e7a9dc26bcf400810e29561f83c9fa7a705451e8d6ff116f"
+    },
+    {
+      "url": "https://api.auping.com/sites/default/files/2023-07/auping-x-margaux-baert-x-sep-verboom-ENG.mp4",
+      "path": "assets/local-videos/55b064886673d4d9.mp4",
+      "bytes": 5101666,
+      "duration": 31.914,
+      "durationDelta": 0.014000000000002899,
+      "audioPreserved": true,
+      "sha256": "8836fe6d3ed90871d1a4521fc976ce549530abaeb0081297a3fd341d43bea77b"
+    }
+  ]
+}

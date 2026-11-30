@@ -72,7 +72,7 @@
     "assets/snapshot-interactions.js": "81a309df1def2180f4591e0842da7e76666aaf9f",
     "AGENTS.md": "c206abea49a8e9d443bab140a50f0fcd476c3b63"
   },
-  "phase": "Playback owner repair; source localization in progress, not yet claimed complete",
+  "phase": "Local video files prepared; hosted full-route playback verification pending",
   "newOwner": "assets/auping-shared/video-player-v1.js only video[data-auping-video-owner=\"native-v1\"], excludes template/shadow/home/modal/circular existing owners",
   "patchedPages": [
     "about-auping/proudly-manufactured-netherlands/index.html",
@@ -97,5 +97,23 @@
     "news/importance-mental-rest/index.html",
     "news/transforming-mattress-recycling-closing-loop-auping-niagar-wellman-international-and-twe/index.html",
     "stories/body-types/index.html"
+  ],
+  "initialBrowserEvidence": [
+    {
+      "route": "beds/auronde/",
+      "paused": false,
+      "currentTime": 0.554154
+    },
+    {
+      "route": "beds/essential/",
+      "paused": false,
+      "currentTime": 0.576673
+    },
+    {
+      "route": "bed-bases/",
+      "video": 0,
+      "paused": false,
+      "currentTime": 0.407647
+    }
   ]
 }

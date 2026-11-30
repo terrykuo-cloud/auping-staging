@@ -4,11 +4,6 @@
   const BASE = location.pathname.startsWith('/auping-staging') ? '/auping-staging' : '';
   const route = (path) => /^https?:/i.test(path) ? path : `${BASE}${path}`;
   const LOCAL_MEDIA_BASE = `${BASE}/assets/light-catalog/media/`;
-  const LOCAL_WEBM_BASE = `${BASE}/assets/light-catalog/media/`;
-  const RAW_MEDIA_BASE = 'https://raw.githubusercontent.com/damienkuo123/auping-staging/main/assets/light-catalog/media/';
-  const GITHUB_MEDIA_BASE = 'https://github.com/damienkuo123/auping-staging/raw/refs/heads/main/assets/light-catalog/media/';
-  const RAW_WEBM_BASE = 'https://raw.githubusercontent.com/damienkuo123/auping-staging/main/assets/light-catalog/media/';
-  const GITHUB_WEBM_BASE = 'https://github.com/damienkuo123/auping-staging/raw/refs/heads/main/assets/light-catalog/media/';
 
   const links = [
     ['Box Springs 床組', '/box-springs/'], ['床架', '/beds/'], ['床墊', '/mattresses/'],
@@ -62,30 +57,11 @@
     const file = mediaFileFor(current);
     if (!file) return;
 
-    const webmFile = file.replace(/\.mp4$/i, '.webm');
-    // The verified audio-bearing homepage MP4 is the first source on BOTH desktop and mobile.
-    const canWebM = !(file === '1e148dd8972b04e0fe919757c882.mp4') && Boolean(
-      video.canPlayType('video/webm; codecs="vp8"') ||
-      video.canPlayType('video/webm')
-    );
-    const candidates = canWebM
-      ? [
-          `${LOCAL_WEBM_BASE}${webmFile}`,
-          `${LOCAL_MEDIA_BASE}${file}`,
-          `${RAW_WEBM_BASE}${webmFile}`,
-          `${GITHUB_WEBM_BASE}${webmFile}`,
-          `${RAW_MEDIA_BASE}${file}`,
-          `${GITHUB_MEDIA_BASE}${file}`
-        ]
-      : [
-          `${LOCAL_MEDIA_BASE}${file}`,
-          `${RAW_MEDIA_BASE}${file}`,
-          `${GITHUB_MEDIA_BASE}${file}`
-        ];
+    // Same-origin files only; no dependency on another GitHub account.
+    const candidates = [`${LOCAL_MEDIA_BASE}${file}`];
 
     video.querySelectorAll('source').forEach((source) => source.remove());
     video.dataset.aupingMediaFile = file;
-    video.dataset.aupingWebmFile = webmFile;
     video.dataset.aupingMediaCandidates = String(candidates.length);
 
     video.muted = true;
