@@ -2824,7 +2824,31 @@
   "limits": [
     "Physical iPhone Safari not tested.",
     "Map tiles and map directions remain external live services.",
-    "One dead source PDF is clearly marked unavailable.",
-    "Seven pre-existing historical content links on the sustainability overview remain unresolved; not static asset references."
-  ]
+    "One dead source PDF is clearly marked unavailable."
+  ],
+  "sustainabilityLinkRepair": {
+    "before": "3ef2601f8cfb6fe905162eb18954a87568e9d667",
+    "blob": "6c31d5700514530aaf26064059078de8e29edbbd",
+    "whitelist": [
+      "about-auping/sustainability/index.html",
+      "docs/sustainability-links-20261201.json",
+      "docs/asset-localization-verification-20261201.json"
+    ],
+    "owner": "Existing static anchors only; no CSS, JS or content rewrite.",
+    "decisions": {
+      "/nl/recycle/": null,
+      "/node/35579/": "/mattresses/evolve-mattress/",
+      "/node/34479/": "/news/royal-auping-and-niagar-achieve-breakthrough-fully-recyclable-mattress/",
+      "/maestro-and-vivo-improved-vita-talalay-originsr-comfort-layer/": null,
+      "/leavings-auping/": "/accessories/leavings-pillow/",
+      "/based-reliable-source/": null,
+      "/give-your-mattress-second-life/": null,
+      "/sustainable-dictionary/": "/stories/sustainable-dictionary/"
+    },
+    "reason": "Three matching local content destinations; four unavailable historical/service CTAs removed. Also repair dictionary inline reference.",
+    "linkAudit": {
+      "checked": 95,
+      "missing": []
+    }
+  }
 }
