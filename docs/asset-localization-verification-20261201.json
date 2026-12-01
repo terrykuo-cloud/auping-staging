@@ -1,0 +1,2830 @@
+{
+  "sourceCommit": "72b5354527a20ad31f97d6b3719dbbaf04090a9b",
+  "deploymentCommit": "8e905677537bdebfe306f50da4867019ec49883d",
+  "deploymentRun": "https://github.com/terrykuo-cloud/auping-staging/actions/runs/46580296271",
+  "deploymentResult": "success",
+  "productionDeployed": false,
+  "assets": [
+    {
+      "path": "assets/vendor/leaflet/leaflet.js",
+      "status": 206,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/vendor/leaflet/leaflet.css",
+      "status": 206,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "index.html",
+      "status": 206,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "assets/vendor/leaflet/images/marker-icon.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/0068d405266fb21458f273e8.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/01ddc2521276d95088512cc5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/01139977ac05b1211b34cbfa.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/02673bd578244eedce43e429.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0271dbb59d7bd79788b2c879.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/009c78349c610fd78c544e80.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/03a130187b75ca3670ef5504.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0335087636bf85fda61bd363.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/02c8d42cb1d3f9d2365430e6.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/034f9afafa4cd14a7ea65109.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/04028b84bad92d4eb89c2b97.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/04a9fbf140f64ea95cf0c405.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/06be848fb7c6cf9a97e05d0c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/07d371f2320248f103c896a5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/099b59f16cc04d682b73e721.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/06e36db8712fe65ca1e70ced.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/0314dd9f2ec159dbda6963ec.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0a78e61fc8ea89a0ba5a6f22.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/0d7a2f102254aaf25172dcd4.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/0b7978f96944922aea4d4230.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/0e3e78c5acb01bcce1fc7424.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/0dc3672e9ec5f0a2566bb6d9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0e62173da650e2f8bdba442f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/11ada94106b23455775a39ef.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0f18e8d6dac798f0cf04b79f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/0c2f1bea924de4dcf3c22529.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/11d13f22ff1bd454f4009d02.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/14a8163d6639c173f4a3631c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/14e6b62e9a2734603d7ae4b5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/1822917d188c275e393ad7ef.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/133443580d08dd459b8edb3d.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/190c6b548b0e5e645841be60.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/1d1f41103348bdd71966d264.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/1c5cfe0e5ef1a8b63e920c13.css",
+      "status": 206,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "assets/local-assets/1ab084246ba0456411d84a92.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/1f30888b5f22bf1ae0b26664.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/1c4d710a7d398758eb666b4e.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/1368f550fd09e24cefef9cf5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/1f4e892ffd176744719cd0fe.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/212ed85bd6e1de21e8244978.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/1f774020e8f21de35132caf7.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2239ef7ec2ee627315e99324.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/225d6e5c80cbefe0e3a59eca.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/2184c877cae1184e82b4de38.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/22dec1fbcce06f669798dd60.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/24441f9468d5cfff138c1d3d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/24b72e804e9dadfe09f2f1e2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2516893dd5fa4e3cd05c1382.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/230549b84cd51fe31211d5b3.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/252a42d9a132bafc29bd8573.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/25701761d6cbeb442fa71516.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/25d696fe24d984ad470cac79.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/274bdf97a2eacfa38b98107e.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/2a0cd7966339f80024e813e9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2b02b8ee8d42265dfd05416b.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/2c738fd4e12dcddb3700a352.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/29f3c6a381a5e5d74949c568.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2c74455d01773e8be0efa5f9.bmp",
+      "status": 206,
+      "type": "image/bmp"
+    },
+    {
+      "path": "assets/local-assets/2cc0854a21182882afb1f43f.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/2dc87a34158cecb0c97f084e.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/2e054e6aa765f51f81c793ce.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2fbc764db07b6f2a4e17bcbc.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3001ffbd8d2d6b8504095c7a.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/3107461b905e98f961179c68.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3534e0831df495e7e56149c9.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/39128b0f1c62e45e23a53170.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/35bba65d15b7fd9d9d4e1588.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/2cc39bea354f01e404199694.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/32722d819216339a37191023.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3a299c4d4f5572214db2a1d2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3accf1e0292dbf21607fa829.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/3b142a2fab4e713475052c43.bin",
+      "status": 206,
+      "type": "application/octet-stream"
+    },
+    {
+      "path": "assets/local-assets/3b2986d7f8e3dbe7272aba81.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/39acb376cb5c0e470b43b976.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3bb626f865992140d2766c2f.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/3c9a1d1618401b2ce36b836f.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/3d11234f3b9d4f12c01f03dd.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/3bea2c0bbee7421f62990d64.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/3ecf40eabe137648e48b2510.css",
+      "status": 206,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "assets/local-assets/401ec9d126c0f571841c2e4f.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/40ffbeafd19c653461b82cad.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4150d58b45ee670c94b65cda.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/4204a615a2d7c68b578d7f29.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/433ed97c40cc8293f00adf01.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4587f581bfedd4f1a3717fc6.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/41c9e6ea11abb0a89c6d1c8a.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/472b06b3ba859942b0cc83b9.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/4a1aeb14f9213f4c01d9dd91.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/4c534e5bc6cee3ed4faeaea2.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/4ca878c9fd44dca229c55dd9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4e1d5699263fa7616c687c36.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/4e81e54cee3227efbdcbf341.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/4eaef6a8416da56b79f84246.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/3916ca98d5430741931b6d74.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4fb94447ce73d4cef8fb121f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/508250fa35fbda66dc0f7198.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/52a24e2f26765ef9e81165f0.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/53cc73cf9f26b93025a57935.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/546669df356df44888aed868.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/54cf99406981d551f362680f.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/554a8b97a9745d49fc640b5c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4979b46387a7224e91db94b1.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/5574023d7cdd1e1f02912803.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/5561a7d84c9f9af7e0d14738.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/4fe6b2828b8069b2539a8c59.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/55f10bd4d5a30435a6675a20.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/56cc8b4c429b2137ec38e707.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/5890a2bc7ce0a03529b6ad7c.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/5915deae21841214cdaba860.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/5a3214e0b865436506789af7.svg",
+      "status": 206,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "assets/local-assets/5bc3893996e2ef3733ab6e87.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/5afde23e131a664ff3bff50c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/5a6513a76d33fbd3fcf90bce.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/5bf09fa01eb3e709da7eccba.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/5c6262b5411d5377c73d0100.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/5d00f470f48714d1000bdf93.js",
+      "status": 206,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/local-assets/5c637636d2f4f80cf04d3406.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/5eea78602aec3ba17d1ed929.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/5d217ec2e0a65eceba71e05b.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/5fac139c681d1a0ca3522187.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/610f3c0cffacad3786076ae1.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/626c9ab15a6f4621c19afb3b.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/611ccd5c606b9beb3ed045f7.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/621aa747eead0999cb4d34c7.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/6347c2d9de215713dfb91944.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/62a7a5f3dd34baeeee1b57a0.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/634c281cf6760cc89a96d83d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/649d8d11f79945fc61b457d6.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/65da7050c0d8242274e67a16.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/66566b369576ad812290b98c.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/66a11d540de4aa858b128a50.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/677fa1789c2154fd415f995d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/695646585ba6002eaffdc224.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/6b96358b50b6ebae250fc508.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/6aab1ab760e1a60c260a1d71.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/6af616db3390ab28f140f449.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/6d50de8d07c851ef88becaf7.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6d4f352cb4eaf7acc28a0891.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6e05c2b5b4d78193f59fc266.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6da5454a55dc113b664f26ed.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6f3aedf02c4412d463e90c21.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/6e67af641ebd6915f9c29a3d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6fe391a138d1909410884972.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/7099b03d979d55bba04ddda1.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/71dc4a1898644fc01bc414f7.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/6d5a6e44aa1a89f4da3ecfb0.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/725c844f9d8203e3cf0d6f05.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/7374369db4743dc336fa1cbe.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/72ec0ed47786d6be39c9cde5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/76127e3471124aaef3da2375.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/76a0c209dd43729932972587.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/74b5772269047053372dc18b.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/78600b3bff83fb3c6bc33d5d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/7bf5d007caa3dd0e0aaf3592.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/7c5688b5d7e988264177cd18.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/7a7665d8f4cdbfd850f01241.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/7782e441c92eff815167472b.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/79a543e6b8949bc3f77df20d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/7f9a4e751426e90b2cc97236.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/78e371f9729ec8cd23aaea8c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/831916e3be9a8669cbf70c59.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/85e770db9889678c4aff0486.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/8600a8bb9e6af1e93314e819.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/876353fc07b941f58ae2a95c.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/797d01f45963504f6eaee7ae.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/81d672bdef885fee0b229a77.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/805776820f858270538b96ba.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/887e40f555c6ba872bf9cce6.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/887f0fcdbd48db13bddb5772.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/888da5f2455a984c2fcfe387.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/89a7f364c6550eb5c8712500.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/8a170f4fb3c39515926731bb.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/8b360030e0a1cefc485d6fd5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/8b757cc4d1c9924fd0fc31c9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/8e14229fc23b1bdf4e39a181.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/8ec59034d44bb7e883747ac1.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/89b29381e7b95b1b353ad726.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/9156c557d71f8d002dfe9936.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/8a9bf605bada7a32ee1ceb80.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/92febd8211ecf963fc53f6b8.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/92e8695e2bd95d72f57f55f7.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/93f2b7e39606b9aa5c7eb78e.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/911dc161075fb0966ffd687d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/94e2c3fbc3fce445a603c338.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/954ed5919188b9a9dd3ed977.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/9658d83900c31917191bed45.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/91efc13e4aa94f62593466df.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/979660694977274764a9b8e7.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/98b910f0208e132f8fc60ce2.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/95f63024baf57e36e8949ff2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/933db795ccc50b4061b3463c.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/997884786431bd868bb01226.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/9cd0e7b9a628e85dbf2fb464.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/9d22a27e5fa476e96e4618fd.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/9e1b567aba46266b92e2bf6d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/949f3fb93eaff73723f18538.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/9cb07c3775a3d02d37d04884.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/9ebef14a516e4b2398320af0.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/9ec07e05f18fb11eeda08bc5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/9f22bba5403bffe5978d87ea.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/9f4141ab699f255be2306e46.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/a06b55adb9c7b27307628b65.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/9fee93864da665daee4f62fc.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/a07805d33e31cc4fd5b5994d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a0ab9869bed1d244173bfce6.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/a203dc2c4c2b0544f6917a69.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a26a50b5090970df9a42380f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a351ecc690cbb5e4be31735f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a343a08e857e2c0ac8202ae4.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a3fa3c005524cc63f18ab653.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a4bd8261ff687c20eeb14d35.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/a4cdb91938c1e94c832feac9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a5bb7858d86df73bf340c9ac.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a7a4821aead1f8bd97d79b23.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/a7b28b0bc46a8a19f2dcf6ae.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a857dc20e036ed1f3ef10e3b.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a99865df05d520390fd5ecb1.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/a9b94d996f07d5873ffdbe5a.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a837fabf150404dee8096979.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/a459898ed50a14cd5886f8d5.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ac398b9dd16ccfa18ceecbb7.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ab94eb09ab69d486fe2b9d0a.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ac89e436b420b6d8b09fa621.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ad36b22c0276f4170be1020a.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/aa32121c8c1f47ff76384a07.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ad71b72faf59bd30c572e863.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ada0bd9cbacab4a9453cc678.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b43879174c1c241847874298.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b35399c8c8915d8143a29d4d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/b0900d7b0982770b1460963f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b48be95a88ea5ff27fc3cfe2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b2907135f4d82ee97f11963b.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/b7395b2b1c001391bf8180cf.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/baee7e1bfbbce63eb2848d49.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/bbe0cc6f01c4e3df763059be.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b85a455d07bb01f0fbdb5d93.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/bcee0dc4c795403baf517934.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/bd3522f00e1c2087f4618f21.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/b7373682bb0abe6557ecea10.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/bc4e7fa0857fb4351f2b98cd.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/b56f483cb3825f4c591cd16a.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c085730dfb4aca429dadac34.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c2614097557cfb2d690f54c2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c39a2428d222b28d9bbcf6a9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/bf3663e148ec3d89a6526937.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c54c7a42d1a3cc30f2161ba1.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c93dd50c4420e233568ec92f.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/c92922f4b683ca3a40db2724.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/c66a8847ded2af18f9c6216d.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ca8008cca88c3af807a42376.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/caee7fbcc9c27b18a07b1d3d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/beba37b010189634af3e2fbb.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/c68487016a8782b1e639e5c2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/catalog-option.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/cc2bc395e66b56b0d5716080.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/cc51cf0d578189d975806dd0.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/cae34003f5ca1986c1e37baf.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/cd95083f5aba4990684c568d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/cdfa64c3e399e0eea9cc38f6.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ce66db3713bd6ee98bedc5cf.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ce30d5c3fa1c01b700f858d2.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/cf6ae9c47fd9cf67b765452c.svg",
+      "status": 206,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "assets/local-assets/cf8c1466f47306e79adb908d.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/cfdf1a3101aaa9bb3836e1a5.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d010b087b7a577168f1cba92.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/d04a41608d6add771a718efe.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d1032e2a76298210f2b970ac.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d27b0c65d4095e1e23ab935b.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d26d7241eef02310fcd83087.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/d32941996d56f076b9dbd161.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d17a7e43f0e6744d9cefcebc.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d63407d73f780430d96e0384.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d639cffb2017995733844a84.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d73dc763f430132f426ac2be.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d76a733fa708e4f2c90d823f.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d5b110df6b04f2da91b0f4b1.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d6e63fff212d088d31b1d424.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d8549aabf45a0632efbe22a7.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/d94efbf7eb5f688d40a23ee2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d9bc1266d7f85833faf7a4d3.svg",
+      "status": 206,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "assets/local-assets/db7b0d6026b62c5eaec636f9.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/dae660bd8ec077f827a31382.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/dc0869fe9205bc79b1037806.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/d7535a56121fdb79b755d722.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/dc353a3dd7f2359032c2ac2e.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/dd2ecd015991a0162e628974.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/dc39a53e0c4cd440080b71eb.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ddaf000cf65c8235f30df27e.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/df9f38f031dea8248c356c82.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/dfceb3c7fe9d645fcda8ac6c.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e046c4959618c8f428e41483.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e082f75c6e7a97c6ad2619a6.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e08efc560de9be770ad9c8e6.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e156944608501aef36d58389.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e3ee1d958a503fdef4172dba.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/dea1eebe3adfc09238d84b61.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/df8ae87c4b7035d19598a7b5.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/e4b2125d58d0c99bbc2cf69a.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/e519ea2b404b46bbc14c1684.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/e5752f25ed4d25c3f83a7590.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/e58dc5f3e0815773dd46b94c.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/e6ea40afe739530fac094612.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/e5f575f2bb15e976501bf655.gif",
+      "status": 206,
+      "type": "image/gif"
+    },
+    {
+      "path": "assets/local-assets/e30230061e0ad4840a3180af.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/e6a78940bc1b15d04e6a8acf.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/e927afe77c1a9854b4e121e8.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/e9ed3103640ac137c57d0a66.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ea53d5426ee09ed6d1138fba.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ec590c9b64e01933e166fe50.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ee1ee6bfe39156f5a586977d.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/ee7e3f676bb4092e2ae9b8b4.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ecd0552349f0af53d68f0c21.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/f01428047403972b0addbbc1.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ef817a3b71d6d697b778097f.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f14a7f83e0d3f83ee420f1ed.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/f02c8d99c0604014f4561ab1.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/ef8d5db5c7809c2dea3f8dc9.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f0cc4e2741bbab0f8d7e5d71.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/f23eb22e06048d4839d954b7.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f332285295a443d7a3e9c7b2.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f250c70b7f9a49596da76531.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f72c29387506dde63eeb9a07.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-assets/f5f1af8a9f9730631fcae3a8.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/f860285f288702c3d4eade26.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f97903b7135b459320335c87.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/f98140dcda1227f6347496e8.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/fa791190ae415222fcc1d072.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/fa56354c047742cb0a2540ba.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/f8e5640ad0d7e79cc2d606ab.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/f910af6a0e1e9ce6c63bbc3c.woff2",
+      "status": 206,
+      "type": "font/woff2"
+    },
+    {
+      "path": "assets/local-assets/fac1a8ab0953f6bc877981ab.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/fd9c0e94983ce8c1d4c4f000.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/fe2ab0caae94441490edd990.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/fe40468a62f69d4857536836.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-assets/ff2fca5d56855e6a5d6ef3d7.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-079478434027accb.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-1732806670364de1.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-2a2907d6f1628cd5.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-2bc362a1af22e934.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-30237ecb7516fdf0.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-245192c3b21e32bf.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-17dbcf71ea4dcfbb.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-47060fa093a14751.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-5d1e33d79e1ac490.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-643910beef0de0c2.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-95f9624d2ad7e9d5.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-5639371f108fd32a.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-99b83e92616b1f9f.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-a24b3980a44f0208.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-65e80540f35175b6.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-b5ecdf05ca9b481d.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-b950e49fc77523b0.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-aec78757e5f52e54.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-bf2cc5bca80a00e2.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-a3909cd6f13f0c50.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-c14c6f78e26d1c8e.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-c4c5cbe6fc321619.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-d8dc5a5f3c90f50e.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-efe1ff8d29a2a82e.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-626eebdd33affcca.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/font-f285a18ad47c6511.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/roboto-LICENSE.txt",
+      "status": 206,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "assets/local-assets/font-e4b43e86c005a136.ttf",
+      "status": 206,
+      "type": "font/ttf"
+    },
+    {
+      "path": "assets/local-assets/roboto-OFL.txt",
+      "status": 206,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "assets/local-assets/select-chevron.svg",
+      "status": 206,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "assets/local-assets/robotoslab-LICENSE.txt",
+      "status": 206,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "assets/local-documents/0e9d37b93ce09c6127e3.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/1ec6cf461634093df238.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/233421afd4361e585e86.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/2ae677056e844acf747c.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/305f0b2cd136ce51da6f.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/03b7cfc42e97474c6307.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/299265421e77e0f93912.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/40c9e338cceb7642be5a.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/13132c4e4acbece7f80a.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/485e007ffc0281a0937c.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/57e233e014237f21c1af.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/3adc8bc92881ce25cffe.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/62d73dea6218ed109a98.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/5218fe8c5b3cb8ae67da.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/67ec6909421f4a1425c2.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/63350894e10917528a4a.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/12c111b0b53239e2a818.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/49a9468aaf827e6fa5e0.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/6da30d14644abfc36e66.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/7fb25b245181fe6044d7.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/631c32a8759b01c6ab75.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/838cc7a398463aed4651.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/6c28ffb20c44d879a096.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/8d9eaac146f21ecbf6f1.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/9ab98961a5a189a31f98.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/8007c32e88fc8e9e533c.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/68d289fcb52928843294.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/8383691b8988f03bf194.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/9bb1ba4f0f094d112b64.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/91f3dc3eeb5337bda41a.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/bd7cf6830e0d1409cea7.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/ac35ce49c2f7aa2ea7f8.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/da0e88d84e5d8359ffc7.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/dcec9c512e1e88ac5164.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/b3c58db6c5679d088bd1.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/e350fb007927345b2357.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/e3b162fd176aca502d99.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/b9d4447f8df772b0ed1d.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/a65d6d0ac99b31a1ff09.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/e65435dad500e284142a.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/e405870f14fbb0d24fcc.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/a50d5b92199eec01d628.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/fad0a203bf9bf5081078.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/fd898e70d87ec163f9de.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/f9c8f01d712ee6b2c3d2.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-documents/f7be843ccf912106e2ce.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-videos/081c3b51fb8d19c4.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/0f25fe3bbc2ff962.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/1474c8e7f88e0f7a.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/002b81bab9748360.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-documents/fece2159cec192e69558.pdf",
+      "status": 206,
+      "type": "application/pdf"
+    },
+    {
+      "path": "assets/local-videos/1e148dd8972b04e0.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/19984ebdf4250ab3.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/128858b9bf6706dc.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/1c887ed4fb0aa061.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/2a7be2063982a32f.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/14947008e928e042.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/320eb0cc04ca7a7a.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/55b064886673d4d9.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/1f3e85fb8e459792.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/5ac5cd9a84f4eb1c.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/36e4576364cf4433.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/53583778a74db8a0.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/5dfca41028b06400.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/6e80d5bc1a41bbfb.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/724c4dfb2eb8fa2e.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/774fb988db63ba3e.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/7ca789dc35dce85d.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/73d125900698e888.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/05f72cf2c5633ed5.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/7da2b7162d969bd3.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/80440ffbe0dbf9bb.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/5fc802b0c06f1f94.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/85e15fec2dee3ed0.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/7f3ed79dd431fbff.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/8fd5e0d2d0cd3cdd.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/868e431274d01da2.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/a0aaf4f2f458aad0.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/a4d48f5edb76bcf9.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/63a85c1538171a73.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/b5ad8c830f65c989.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/96d20907b0a0d86e.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/7480e6aae2a1ed61.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/ac6d416cb5ff3944.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/a6a0f5e03b3978db.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/b6de41705834cf7b.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/9c4b2dd28766336d.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/c52905eb8d766d5e.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/c24954889e86c3e7.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/b6b8f531ef9a1644.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/c77a071649d24553.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/b80e24115f2b4ee9.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/c87b23264e7ee897.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/d77bf46c2507253a.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/dc36f6ae12af2d7a.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/d60baf933a64aeb6.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/f3eca857e9d122d0.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/e725668951b61512.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/dddd103d694b585f.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/fa51b3b5b0f9897f.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    },
+    {
+      "path": "assets/local-videos/poster-0ce2852af9efac5f.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-558d39c1352fed94.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-5e7f8ae2779f3d01.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-videos/poster-824264882c829bb3.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-8aa05b39f52eaff4.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-af465a145324953e.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-videos/poster-c9a5b29e9f7de9b2.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-f06512c6da3e81c6.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-f2b46eb39a8d5b8b.jpg",
+      "status": 206,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "assets/local-videos/poster-e66a8b6de98eb183.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/poster-fe70be31e4b6907e.png",
+      "status": 206,
+      "type": "image/png"
+    },
+    {
+      "path": "assets/local-videos/bda606987b7ecc9f.mp4",
+      "status": 206,
+      "type": "video/mp4"
+    }
+  ],
+  "videos": [
+    {
+      "path": "assets/local-videos/1e148dd8972b04e0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/14457609"
+    },
+    {
+      "path": "assets/local-videos/7480e6aae2a1ed61.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/18890721"
+    },
+    {
+      "path": "assets/local-videos/36e4576364cf4433.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/24958617"
+    },
+    {
+      "path": "assets/local-videos/96d20907b0a0d86e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12458849"
+    },
+    {
+      "path": "assets/local-videos/002b81bab9748360.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11588401"
+    },
+    {
+      "path": "assets/local-videos/a0aaf4f2f458aad0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/800968"
+    },
+    {
+      "path": "assets/local-videos/6e80d5bc1a41bbfb.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1693422"
+    },
+    {
+      "path": "assets/local-videos/bda606987b7ecc9f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/35285403"
+    },
+    {
+      "path": "assets/local-videos/b6b8f531ef9a1644.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/6674560"
+    },
+    {
+      "path": "assets/local-videos/a6a0f5e03b3978db.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4140513"
+    },
+    {
+      "path": "assets/local-videos/ac6d416cb5ff3944.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1722158"
+    },
+    {
+      "path": "assets/local-videos/7da2b7162d969bd3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2731074"
+    },
+    {
+      "path": "assets/local-videos/b5ad8c830f65c989.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2324604"
+    },
+    {
+      "path": "assets/local-videos/f3eca857e9d122d0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3038836"
+    },
+    {
+      "path": "assets/local-videos/724c4dfb2eb8fa2e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1844727"
+    },
+    {
+      "path": "assets/local-videos/0f25fe3bbc2ff962.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1344628"
+    },
+    {
+      "path": "assets/local-videos/081c3b51fb8d19c4.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1542581"
+    },
+    {
+      "path": "assets/local-videos/d60baf933a64aeb6.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11332270"
+    },
+    {
+      "path": "assets/local-videos/14947008e928e042.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/20786946"
+    },
+    {
+      "path": "assets/local-videos/b80e24115f2b4ee9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/11538172"
+    },
+    {
+      "path": "assets/local-videos/320eb0cc04ca7a7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12896873"
+    },
+    {
+      "path": "assets/local-videos/dddd103d694b585f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4753444"
+    },
+    {
+      "path": "assets/local-videos/7ca789dc35dce85d.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3877183"
+    },
+    {
+      "path": "assets/local-videos/128858b9bf6706dc.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/8941947"
+    },
+    {
+      "path": "assets/local-videos/7f3ed79dd431fbff.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/6896477"
+    },
+    {
+      "path": "assets/local-videos/19984ebdf4250ab3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3858413"
+    },
+    {
+      "path": "assets/local-videos/fa51b3b5b0f9897f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4153350"
+    },
+    {
+      "path": "assets/local-videos/b6de41705834cf7b.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2170809"
+    },
+    {
+      "path": "assets/local-videos/80440ffbe0dbf9bb.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2148822"
+    },
+    {
+      "path": "assets/local-videos/a4d48f5edb76bcf9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1844421"
+    },
+    {
+      "path": "assets/local-videos/5dfca41028b06400.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4678459"
+    },
+    {
+      "path": "assets/local-videos/774fb988db63ba3e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3958468"
+    },
+    {
+      "path": "assets/local-videos/5fc802b0c06f1f94.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5214888"
+    },
+    {
+      "path": "assets/local-videos/c77a071649d24553.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4015829"
+    },
+    {
+      "path": "assets/local-videos/868e431274d01da2.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2492599"
+    },
+    {
+      "path": "assets/local-videos/c87b23264e7ee897.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3071832"
+    },
+    {
+      "path": "assets/local-videos/d77bf46c2507253a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2373696"
+    },
+    {
+      "path": "assets/local-videos/5ac5cd9a84f4eb1c.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3010079"
+    },
+    {
+      "path": "assets/local-videos/8fd5e0d2d0cd3cdd.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3483583"
+    },
+    {
+      "path": "assets/local-videos/1474c8e7f88e0f7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4996878"
+    },
+    {
+      "path": "assets/local-videos/73d125900698e888.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/4495620"
+    },
+    {
+      "path": "assets/local-videos/2a7be2063982a32f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/247636"
+    },
+    {
+      "path": "assets/local-videos/c52905eb8d766d5e.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/424000"
+    },
+    {
+      "path": "assets/local-videos/85e15fec2dee3ed0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1414293"
+    },
+    {
+      "path": "assets/local-videos/1c887ed4fb0aa061.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1092408"
+    },
+    {
+      "path": "assets/local-videos/e725668951b61512.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/3445979"
+    },
+    {
+      "path": "assets/local-videos/1f3e85fb8e459792.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/12031544"
+    },
+    {
+      "path": "assets/local-videos/dc36f6ae12af2d7a.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/2761145"
+    },
+    {
+      "path": "assets/local-videos/05f72cf2c5633ed5.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/48851239"
+    },
+    {
+      "path": "assets/local-videos/c24954889e86c3e7.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5195723"
+    },
+    {
+      "path": "assets/local-videos/9c4b2dd28766336d.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/27628636"
+    },
+    {
+      "path": "assets/local-videos/53583778a74db8a0.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/16072605"
+    },
+    {
+      "path": "assets/local-videos/63a85c1538171a73.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/36715479"
+    },
+    {
+      "path": "assets/local-videos/55b064886673d4d9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5101666"
+    },
+    {
+      "path": "assets/light-catalog/media/927e13502742db5ff7e642b84de9.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/539240"
+    },
+    {
+      "path": "assets/light-catalog/media/193fbd75c0b38f98e24babb9116b.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/501533"
+    },
+    {
+      "path": "assets/light-catalog/media/2c7f60394e11ffca478b4cf3324f.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/906609"
+    },
+    {
+      "path": "assets/light-catalog/media/e9b877417b0f4a580bed30e01448.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1353158"
+    },
+    {
+      "path": "assets/light-catalog/media/2a7be2063982a32f62c283deeca6.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1685671"
+    },
+    {
+      "path": "assets/finalv2-mattresses-20261021/circular-mattresses.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/5960032"
+    },
+    {
+      "path": "assets/light-catalog/media/1c887ed4fb0aa061cf0eeca786c3.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1/1160562"
+    }
+  ],
+  "browserChecks": [
+    {
+      "route": "/",
+      "width": 1440,
+      "result": "Loaded images are same-origin and not broken; lookbook href points to local PDF."
+    },
+    {
+      "route": "/beds/auronde/",
+      "width": 1440,
+      "result": "Play button starts local video; currentTime advanced from 0.174048 to 9.350718; paused false. Loaded images same-origin, no broken images."
+    },
+    {
+      "route": "/accessories/leavings-pillow/",
+      "width": 390,
+      "result": "Responsive image identities load local JPEG files, naturalWidth 684 and 748; screenshot layout checked."
+    },
+    {
+      "route": "/bed-linen/fitted-sheets/jersey-190-fitted-sheet-mattress/",
+      "width": 440,
+      "result": "No broken loaded images or external image sources observed."
+    },
+    {
+      "route": "/store-locator/",
+      "width": 440,
+      "result": "All six Taiwan dealers rendered. Local Leaflet script loaded; OSM tiles load successfully."
+    },
+    {
+      "route": "/mattresses/elite-mattress/",
+      "width": 1440,
+      "result": "No broken loaded images or external image sources observed."
+    },
+    {
+      "route": "/about-auping/b-corp/",
+      "width": 1440,
+      "result": "No broken loaded images or external image sources observed."
+    }
+  ],
+  "limits": [
+    "Physical iPhone Safari not tested.",
+    "Map tiles and map directions remain external live services.",
+    "One dead source PDF is clearly marked unavailable.",
+    "Seven pre-existing historical content links on the sustainability overview remain unresolved; not static asset references."
+  ]
+}
