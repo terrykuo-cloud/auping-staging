@@ -21,5 +21,29 @@
   "linkAudit": {
     "checked": 95,
     "missing": []
+  },
+  "verification": {
+    "commit": "1994f741a0149501e0783722492dc6c111f25b2e",
+    "deploymentRun": "https://github.com/terrykuo-cloud/auping-staging/actions/runs/46610461820",
+    "browser": {
+      "widths": [
+        1440,
+        390,
+        440
+      ],
+      "removedLegacyTargets": 7,
+      "linkedDestinationsClicked": [
+        "Evolve mattress",
+        "Fully recyclable mattress article",
+        "Leavings pillow"
+      ],
+      "loadedBrokenImages": 0
+    },
+    "staticResources": {
+      "checked": 204782,
+      "missing": 0,
+      "syntaxErrors": 0
+    },
+    "productionDeployed": false
   }
 }
