@@ -116,6 +116,12 @@
     "pointerDragBothDirections": true,
     "unrelatedMarkupUnchanged": true,
     "sharedFilesUnchanged": true,
-    "physicalIPhoneNotTested": true
+    "physicalIPhoneNotTested": true,
+    "all25DesktopPreviousWrap": true,
+    "all25Mobile390Keyboard": true
+  },
+  "deployment": {
+    "commit": "9d6d912f340c506e76e6e794454777bcd3d885e7",
+    "run": "https://github.com/terrykuo-cloud/auping-staging/actions/runs/46676571119"
   }
 }
