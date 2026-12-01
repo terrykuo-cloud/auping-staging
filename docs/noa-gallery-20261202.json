@@ -1,0 +1,41 @@
+{
+  "currentMain": "0387b7f9ded62867277b92113c8e8d22e140f237",
+  "originalBlob": "b9df4780796bf70a916b519c79419bd3fd216518",
+  "whitelist": [
+    "beds/noa/index.html",
+    "assets/auping-shared/noa-colours-gallery-v1.js",
+    "docs/noa-gallery-20261202.json"
+  ],
+  "routes": [
+    "/beds/noa/"
+  ],
+  "owner": "No loaded script contains Gallery or Slick handlers. rc73-page.js handles navigation/filter contracts only; rc7-runtime.js handles shared navigation/Read More. No inline scripts. Static cloned Slick markup retained; new controller explicitly opted in on exact section ID only.",
+  "media": "Existing local JPG 02673bd578244eedce43e429.jpg matches official Noa Accessoires 4 original URL. Production naturalWidth=816, computed opacity=0. Restore existing ProductOverviewHeader_imageLoaded___Amot CSS class.",
+  "official": "https://www.auping.com/en/beds/noa; previous on slide 0 wraps to 3",
+  "rollback": "Restore original Noa HTML; new JS is loaded by this page only.",
+  "validation": {
+    "desktop1440": {
+      "previous0to3": true,
+      "next3to0": true,
+      "thumbnail0to1": true
+    },
+    "mobile390": {
+      "keyboard1to2": true,
+      "drag2to3": true,
+      "wrap3to0": true
+    },
+    "mobile440": {
+      "reverseDrag0to3": true
+    },
+    "image": {
+      "naturalWidth": 816,
+      "opacity": 1,
+      "desktopAndMobileVisible": true,
+      "originalFileUnchanged": true
+    },
+    "unrelatedHTMLByteEquivalent": true,
+    "sharedFilesUnchanged": true,
+    "physicalIPhoneSafariNotTested": true,
+    "productionDeployed": false
+  }
+}
