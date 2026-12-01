@@ -1,0 +1,121 @@
+{
+  "before": "10cc50bf670d1c85a93556bab9e70879454c5c9f",
+  "owner": "CtaSlider snapshot markup has no active controller. rc73-page.js and rc7-runtime.js contain no CtaSlider binding; ModelSlider owner is a different component.",
+  "scope": [
+    {
+      "path": "beds/auronde-blush/index.html",
+      "blob": "26bb0d0b68b77831eddb0ee55ca8e0c2cb32d444"
+    },
+    {
+      "path": "beds/auronde-natural-walnut/index.html",
+      "blob": "765d0df3a185b8ad3165e114ec6d0ba47c2da862"
+    },
+    {
+      "path": "beds/auronde-pine-green/index.html",
+      "blob": "e0bd1a5e35d95e45f55f68f9622ddb9317509666"
+    },
+    {
+      "path": "beds/auronde-warm-grey/index.html",
+      "blob": "94228741311163bd74a92142759765fbdcff9841"
+    },
+    {
+      "path": "beds/auronde-white-oak/index.html",
+      "blob": "ab7cbec010c5356802c29efb6b0c4d7c79b9d771"
+    },
+    {
+      "path": "beds/auronde/index.html",
+      "blob": "84888ac956ca9ab8f6b8d5472b4c48e69cffead7"
+    },
+    {
+      "path": "beds/essential-deep-black-headboard/index.html",
+      "blob": "5293189f1ec6cafa4601bb76b97d9fb50aca8627"
+    },
+    {
+      "path": "beds/essential-deep-black/index.html",
+      "blob": "607369e20d33cbdd732a08dcd4dc162c1515d22d"
+    },
+    {
+      "path": "beds/essential-pine-green/index.html",
+      "blob": "ff0fb7f0e0cfce00e2b10b3db2a6b050aae77080"
+    },
+    {
+      "path": "beds/essential-pure-white/index.html",
+      "blob": "4bca0bac34d3f88dfe2c85aabd682797e96616f3"
+    },
+    {
+      "path": "beds/essential-sand-beige/index.html",
+      "blob": "9cdeb697e3dee40453eb8d1823d27a978dd8e541"
+    },
+    {
+      "path": "beds/essential-warm-grey/index.html",
+      "blob": "683f09a9d3eb003308ad37451dd5405c51239872"
+    },
+    {
+      "path": "beds/essential/index.html",
+      "blob": "768b5e3e231c37411404a14dd76131a944b06e13"
+    },
+    {
+      "path": "beds/noa-balanced-oak-open-lamellas-headboard/index.html",
+      "blob": "02a7a9dc18311a85b36c7045e2ac7798def50191"
+    },
+    {
+      "path": "beds/noa-balanced-oak-table/index.html",
+      "blob": "4a1e9225b8b1740670783cd104c880c95edbc0f5"
+    },
+    {
+      "path": "beds/noa-chocolate-brown-oak/index.html",
+      "blob": "a629b4a9951b361dfe847aec82fff5d442a4f1ba"
+    },
+    {
+      "path": "beds/noa-midnight-black-oak/index.html",
+      "blob": "e5d8258fca2fd507a32d40027b7ff7182749c43d"
+    },
+    {
+      "path": "beds/noa-soft-white-oak-headboard/index.html",
+      "blob": "03cb66641118e308b84ca094d83dd9dc4159fe2a"
+    },
+    {
+      "path": "beds/noa-soft-white-oak/index.html",
+      "blob": "60adb923dc933896e50f4bf87ca8a9011699c9ac"
+    },
+    {
+      "path": "beds/original-blush/index.html",
+      "blob": "49600737150560f2ebc8800b588e0a9b91a0b28f"
+    },
+    {
+      "path": "beds/original-deep-black/index.html",
+      "blob": "486d875c95b0f457d6ee72dc3e658f72d4059c0e"
+    },
+    {
+      "path": "beds/original-pine-green-dew-emerald/index.html",
+      "blob": "321fb04b0d676fd1a403e162873ac64b1ee9e6c2"
+    },
+    {
+      "path": "beds/original-pine-green/index.html",
+      "blob": "dd766025a5cb603c1bde09a6a284f05d030ffe0f"
+    },
+    {
+      "path": "beds/original-royal-blue/index.html",
+      "blob": "0874f2768f3e8ee7ac2063dc64cb6db0b334b5a1"
+    },
+    {
+      "path": "beds/original-warm-grey/index.html",
+      "blob": "a00a098acd3c10067f3b84e76db865fb285cf790"
+    }
+  ],
+  "newOwner": "assets/auping-shared/bed-related-carousel-v1.js; only data-bed-related-carousel=v1 sections",
+  "official": "https://www.auping.com/en/beds/auronde; Next advances one card (399px at desktop), cloned infinite strip; mobile 1.1 cards",
+  "protected": "All page markup outside section opt-in and one script tag; existing shared JS/CSS untouched.",
+  "validation": {
+    "all25DesktopNext": true,
+    "desktopPreviousAndWrap": true,
+    "mobileWidths": [
+      390,
+      440
+    ],
+    "pointerDragBothDirections": true,
+    "unrelatedMarkupUnchanged": true,
+    "sharedFilesUnchanged": true,
+    "physicalIPhoneNotTested": true
+  }
+}
